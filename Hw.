@@ -1,0 +1,21 @@
+echo "enter 1-0"
+read a
+echo "enter second 1-0"
+read b
+echo "What logical operator do you want to use ?"
+echo "1-AND, 2-OR, 3-NOT"
+read c
+if [ $c -eq 1 ]; then
+    echo "$a ve $b'nin sonucu : $((a&&b))"
+elif [ $c -eq 2 ]; then
+    echo "$a veya $b'nin sonucu : $((a||b))"
+elif [ $c -eq 3 ]; then
+    if [ $a -eq 1 ]; then
+        echo "result: 0"
+    else
+        echo "result: 1"
+    fi
+else
+    echo "Enter 1, 2 or 3"
+fi
+ 
